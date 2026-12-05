@@ -415,7 +415,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Author
 
-**Haider Khan**
+**Rakesh**
 
 ## Known Issues & Suggestions
 
